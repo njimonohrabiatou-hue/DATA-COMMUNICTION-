@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Telegraph key illustration</title>
+  <desc id="desc">A close illustration of a telegraph key on a desk.</desc>
+  <rect width="900" height="560" fill="#ffffff"/>
+  <rect x="90" y="380" width="720" height="70" rx="20" fill="#172033"/>
+  <rect x="165" y="335" width="250" height="58" rx="18" fill="#3346a8"/>
+  <circle cx="215" cy="320" r="54" fill="#0f9f9a"/>
+  <circle cx="215" cy="320" r="22" fill="#ffffff"/>
+  <rect x="280" y="258" width="330" height="42" rx="21" transform="rotate(-9 280 258)" fill="#ee6352"/>
+  <circle cx="625" cy="244" r="46" fill="#f7b32b"/>
+  <circle cx="625" cy="244" r="18" fill="#ffffff"/>
+  <path d="M150 165h600" stroke="#d8e2ee" stroke-width="8" stroke-linecap="round"/>
+  <path d="M150 205h600" stroke="#d8e2ee" stroke-width="8" stroke-linecap="round"/>
+  <text x="450" y="95" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="#172033">Telegraph Key</text>
+  <text x="450" y="138" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#5c687c">A switch that creates Morse code pulses</text>
+</svg>

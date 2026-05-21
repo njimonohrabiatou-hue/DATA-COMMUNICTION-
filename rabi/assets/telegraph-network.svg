@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Telegraph network illustration</title>
+  <desc id="desc">Telegraph poles carrying a signal between two towns.</desc>
+  <rect width="900" height="560" fill="#ffffff"/>
+  <rect x="0" y="390" width="900" height="170" fill="#eef6f8"/>
+  <path d="M80 300 C240 210, 420 210, 590 300 S820 390, 900 320" fill="none" stroke="#3346a8" stroke-width="9" stroke-linecap="round"/>
+  <path d="M80 345 C240 255, 420 255, 590 345 S820 435, 900 365" fill="none" stroke="#0f9f9a" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#172033">
+    <rect x="145" y="185" width="22" height="265" rx="8"/>
+    <rect x="135" y="205" width="110" height="16" rx="8"/>
+    <rect x="435" y="150" width="22" height="300" rx="8"/>
+    <rect x="390" y="174" width="125" height="16" rx="8"/>
+    <rect x="710" y="205" width="22" height="245" rx="8"/>
+    <rect x="660" y="228" width="125" height="16" rx="8"/>
+  </g>
+  <circle cx="156" cy="300" r="12" fill="#f7b32b"/>
+  <circle cx="446" cy="252" r="12" fill="#f7b32b"/>
+  <circle cx="721" cy="324" r="12" fill="#f7b32b"/>
+  <text x="450" y="90" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="#172033">Telegraph Network</text>
+  <text x="450" y="133" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#5c687c">Messages travel through wires between stations</text>
+</svg>
